@@ -1,0 +1,9 @@
+earthengine-api
+rasterio
+numpy
+Pillow
+torch
+torchvision
+matplotlib
+tqdm
+requests
